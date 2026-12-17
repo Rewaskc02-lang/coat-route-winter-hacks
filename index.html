@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Coat Route — Campus winter drive</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <span class="wordmark"><span class="mark" aria-hidden="true">✳</span> Coat Route</span>
+    <span class="edition">Campus winter drive</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="title">
+      <div>
+        <h1 id="title">One trip.<br>More warmth.</h1>
+        <p>Pick up a bundle from your campus and bring it to the winter drive. Each bundle goes to one volunteer at a time.</p>
+      </div>
+      <aside class="profile">
+        <label for="profile">Try a volunteer profile</label>
+        <select id="profile"></select>
+        <p id="profile-detail"></p>
+      </aside>
+    </section>
+    <section class="board" aria-labelledby="board-heading">
+      <div class="board-header">
+        <h2 id="board-heading">Pickup board</h2>
+        <p id="count"></p>
+      </div>
+      <p id="feedback" role="status" hidden></p>
+      <div id="pickups" class="pickups" aria-busy="true"></div>
+    </section>
+  </main>
+  <footer>Sample campus and volunteers. Pickup permissions are evaluated by Cedar on the local server.</footer>
+</body>
+</html>
